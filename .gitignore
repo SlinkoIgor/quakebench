@@ -1,0 +1,23 @@
+# Only the benchmark inputs, documentation and source code belong here.
+*
+!/.gitignore
+!/README.md
+!/CITATION.cff
+!/build_data.py
+!/collect.py
+!/review.py
+!/report.py
+!/data/
+!/data/catalog.csv
+!/data/core.csv
+!/data/extended.csv
+!/data/regions.csv
+!/tests/
+!/tests/test_*.py
+!/docs/
+!/docs/*.md
+!/LICENSE
+.env*
+__pycache__/
+runs/
+results/
